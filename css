@@ -1,0 +1,68 @@
+/* Elecxo */
+
+position: absolute;
+width: 118px;
+height: 43px;
+left: 240px;
+top: 37px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 600;
+font-size: 35px;
+line-height: 43px;
+/* identical to box height */
+
+color: #0B7EEA;
+
+/* Home About Contact Us Blog */
+
+position: absolute;
+width: 446px;
+height: 24px;
+left: 897px;
+top: 47px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+
+color: #707070;
+
+/* e-commerce 1 */
+
+position: absolute;
+width: 30px;
+height: 30px;
+left: 1543px;
+top: 47px;
+
+background: url(e-commerce.png);
+/* shopping__1_-removebg-preview 1 */
+
+position: absolute;
+width: 129.06px;
+height: 129.06px;
+left: 280.51px;
+top: 1010.92px;
+
+background: url(image.png);
+/* Elecxo */
+
+position: absolute;
+width: 109px;
+height: 28px;
+left: 240px;
+top: 2530px;
+
+font-family: 'Montserrat';
+font-style: normal;
+font-weight: 500;
+font-size: 33px;
+line-height: 28px;
+/* identical to box height, or 85% */
+
+color: #FFFFFF;
+
